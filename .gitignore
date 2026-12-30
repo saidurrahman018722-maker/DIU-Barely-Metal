@@ -1,13 +1,13 @@
 # Benchmark & local runtime artifacts
-.bench
-.bench.exe
-.benchdata/
+/.bench
+/.bench.exe
+/.benchdata/
 /data/
 *.wal
 *.pack
 
-# Local compiled binaries
-server
-server.exe
-bench
-bench.exe
+# Local compiled binaries (repo root only)
+/server
+/server.exe
+/bench
+/bench.exe
